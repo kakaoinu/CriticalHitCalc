@@ -74,6 +74,12 @@ h1 {
     border-color: #c0392b;
 }
 
+footer {
+    color: #666;
+    font-size: 13px;
+    text-align: center;
+}
+
 .overall-total {
     font-size: 24px;
     font-weight: bold;
